@@ -1,0 +1,56 @@
+body{
+    margin: 0;
+    font-family: Arial;
+}
+
+.services-banner{
+    background: darkblue;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.services-banner h1{
+    font-size: 50px;
+}
+
+.services-banner p{
+    font-size: 20px;
+}
+
+.services-section{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    padding: 80px;
+}
+
+.service-card{
+    background: white;
+    padding: 30px;
+    border-radius: 30px;
+    box-shadow: 0px 0px 10px lightgray;
+    text-align: center;
+}
+
+.service-card h2{
+    color: darkblue;
+}
+
+.service-card p{
+    line-height: 25px;
+}
+
+.service-card button{
+    background: orange;
+    padding: 10px 18px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.service-card:hover{
+    transform: translateY(-5px);
+    transition: 0.3s;
+}

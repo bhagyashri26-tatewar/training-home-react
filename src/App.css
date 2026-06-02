@@ -1,0 +1,33 @@
+body{
+  margin: 0;
+  font-family: sans-serif;
+  background: #f4f4f4;
+}
+
+.navbar{
+  background-color: gray;
+  color: black;
+  margin: 10px;
+  border-radius: 5px;
+}
+
+.nav-links{
+  list-style-type: none;
+  display: flex;
+  gap: 10px;
+}
+
+.nav-links li{
+  cursor: pointer;
+}
+
+.nav-links li:hover{
+  background-color: black;
+  color: white;
+}
+
+.home{
+  text-decoration: underline;
+  color: blueviolet;
+}
+

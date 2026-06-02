@@ -1,0 +1,92 @@
+body{
+    margin: 0;
+    font-family: Arial;
+}
+
+.about-banner{
+    background: darkblue;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.about-banner h1{
+    font-size: 50px;
+}
+
+.about-banner p{
+    font-size: 20px;
+}
+
+.about-section{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px;
+    gap: 50px;
+}
+
+.about-left img{
+    width: 500px;
+    border-radius:  10px;
+}
+
+.about-right{
+    width: 50%;
+}
+
+.about-right h2{
+    font-size: 40px;
+    color: darkblue;
+}
+
+.about-right p{
+    font-size: 18px;
+    line-height: 30px;
+}
+
+.about-right button{
+    padding: 12px 20px;
+    background: orange;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.vision-section{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background: #f5f5f5;
+    padding: 80px;
+}
+
+.vision-card{
+    background: white;
+    width: 350px;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px lightgray;
+}
+
+.achievement-section{
+    text-align: center;
+    padding: 80px;
+}
+
+.achievement-box{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.achievement-card{
+    background: darkblue;
+    color: white;
+    width: 220px;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+
